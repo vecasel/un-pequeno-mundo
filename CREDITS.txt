@@ -1,0 +1,9 @@
+Música: Clair de lune, Claude Debussy. Piano/grabación: Laurens Goedhart, 2011.
+Fuente: https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg
+Licencia de grabación: Creative Commons Attribution 3.0 Unported — https://creativecommons.org/licenses/by/3.0/
+Cambios: transcodificación a MP3; sin cambios musicales.
+
+Tipografía: Gelasio. Copyright 2022 The Gelasio Project Authors — https://github.com/SorkinType/Gelasio
+Licencia: SIL Open Font License 1.1, texto completo en Gelasio-OFL.txt. Fuente no modificada.
+
+Modelos, texturas, iconos, efectos y composición musical sintetizada: recursos originales del proyecto.
