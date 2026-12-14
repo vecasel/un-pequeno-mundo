@@ -33,7 +33,7 @@
       }
       async function startTerrarium(){
         const parts=[];let downloaded=0;
-        for(const url of ["data-05c946115253-000.part","data-05c946115253-001.part","data-05c946115253-002.part"]){
+        for(const url of ["data-05c946115253-000.part","data-05c946115253-001.part","data-05c946115253-002.part","data-05c946115253-003.part","data-05c946115253-004.part","data-05c946115253-005.part","data-05c946115253-006.part"]){
           const response=await fetch(url);if(!response.ok)throw Error('No se pudo descargar un recurso ('+response.status+').');
           const data=await response.arrayBuffer();parts.push(data);downloaded+=data.byteLength;
           status.textContent='Preparando tu sorpresa… '+Math.round(downloaded/1048576)+' / '+Math.ceil(57292539/1048576)+' MB';
